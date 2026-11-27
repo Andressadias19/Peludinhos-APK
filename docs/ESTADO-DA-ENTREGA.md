@@ -1,4 +1,4 @@
-# Estado da entrega - 19/11/2026
+# Estado da entrega - 27/11/2026
 
 ## Projeto
 
@@ -80,12 +80,16 @@ O frontend e a API Express estão publicados no Render. O navegador acessa a API
 
 O repositório também inclui uma execução local independente com três containers: frontend servido pelo Nginx, API Express e PostgreSQL. Nesse ambiente, as fotos ficam em volumes locais e os dados de demonstração são fictícios. Ele não acessa nem altera os dados publicados no Render/Supabase.
 
+## Aplicativo mobile
+
+Foi incorporada uma primeira versão mobile desenvolvida com Expo e React Native, com telas de mapa, animais, avistamentos, desaparecimentos, autenticação e perfil. O login e o cadastro possuem chamadas à API, mas o aplicativo ainda usa dados de exemplo e estado local para animais, avistamentos e desaparecimentos. A integração desses fluxos com a API e a persistência compartilhada ainda precisam ser concluídas; a versão mobile não deve ser apresentada como funcionalidade já conectada aos dados do site.
+
 ## Próximos marcos sugeridos
 
 1. Validar no servidor todos os campos do cadastro de usuário e limitar tentativas de login.
 2. Usar um banco separado para os testes automatizados.
 3. Definir o fluxo de correção de pedidos de associação (`CORRECAO_SOLICITADA`).
 4. Avaliar o vínculo dos desaparecimentos com o cadastro de animais e a privacidade das fotos de perfil.
+5. Integrar os fluxos do aplicativo mobile à API e validar o uso dos dados persistidos compartilhados.
 
-Para instalação, migrações e configuração do primeiro administrador, consulte o [Guia técnico](GUIA-TECNICO.md). Para responsabilidades e próximos trabalhos, consulte [Contribuições e planejamento](CONTRIBUICOES.md).
-
+Para instalação, migrações e configuração do primeiro administrador, consulte o [Guia técnico](GUIA-TECNICO.md).

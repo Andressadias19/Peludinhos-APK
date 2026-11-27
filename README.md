@@ -19,6 +19,18 @@ O Peludinhos é uma aplicação web que ajuda cidadãos e poder público a regis
 - **Dados e imagens na hospedagem:** PostgreSQL e Supabase Storage.
 - **Demonstração local:** Docker Compose com frontend, API e PostgreSQL em três containers.
 
+## Aplicativo mobile
+
+O diretório `mobile/` contém uma primeira versão para Android e iOS feita com Expo e React Native. Para iniciar o Expo, entre nessa pasta, instale as dependências e execute `npm start`. A aplicação móvel ainda está em integração: o login e o cadastro tentam usar a API, enquanto os dados de animais, avistamentos e desaparecimentos usam exemplos e estado local. Portanto, esses registros ainda não são compartilhados com o site nem persistidos no banco.
+
+```powershell
+cd mobile
+npm install
+npm start
+```
+
+O endereço da API pode ser configurado na tela de login do aplicativo. Em desenvolvimento, use um endereço de API acessível pelo dispositivo; `localhost` no celular aponta para o próprio celular.
+
 ## Executar a demonstração local
 
 É necessário ter o Docker Desktop instalado e em execução. Na raiz do repositório, crie o arquivo de configuração:
@@ -40,7 +52,6 @@ Acesse http://localhost:8080. A demonstração Docker usa dados fictícios, banc
 | Documento | Conteúdo |
 | --- | --- |
 | [Estado da entrega](docs/ESTADO-DA-ENTREGA.md) | Funcionalidades implementadas, limitações e arquitetura atual. |
-| [Contribuições e planejamento](docs/CONTRIBUICOES.md) | Participação no projeto e próximos trabalhos. |
 | [Guia técnico](docs/GUIA-TECNICO.md) | Desenvolvimento local, banco de dados, administração e testes. |
 | [Documentação da API](docs/API.md) | Rotas e comportamento da API. |
 | [Contrato OpenAPI](docs/openapi.json) | Especificação da API em formato OpenAPI. |
